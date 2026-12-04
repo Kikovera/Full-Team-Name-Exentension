@@ -116,6 +116,11 @@ const replacementMap = new Map([
   ["Sporting CP", "Sporting Lisbon"],
   ["Hampton & Richmond", "Hampton & Richmond Borough"],
   ["PSG", "Paris Saint-Germain"],
+  ["Dover", "Dover Athletic"],
+  ["Salzburg", "Red Bull Salzburg"],
+  ["Hartberg", "TSV Hartberg"],
+  ["St. Mirren", "St Mirren"]
+  
 ]);
 
 const pattern = Array.from(replacementMap.keys())
